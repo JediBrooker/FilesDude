@@ -43,5 +43,8 @@
     "tsx": "^4.20.6",
     "typescript": "5.9.3"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "readdir-glob": "4.0.1"
+  }
 }
